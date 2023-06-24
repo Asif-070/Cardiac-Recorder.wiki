@@ -2,7 +2,7 @@
 
 'CardiacRecorder' is an android application that provides a user-friendly interface that effortlessly caters to users of all backgrounds. With its range of features, the app provides an experience for individuals seeking to monitor and maintain their cardiovascular health.
 
-Here is the details of the application
+Here is the details of the application.
 # Team members
 
 <table style="border: 1px solid black;">
