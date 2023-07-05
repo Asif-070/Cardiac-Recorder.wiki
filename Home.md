@@ -7,8 +7,8 @@ Here is the details of the application.
 
 <table style="border: 1px solid black;">
   <tr> 
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/4803c8e6-afc1-4f3d-b1a7-5a2856fa2c4b" height = "450px" width="400px"/></td>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/6cb1a0b0-a816-44db-927b-16158da68771" height = "450px" width="400px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/f2f9c42b-cf11-4989-99f8-1cd551ea21cd)" height = "450px" width="400px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/c9b6b762-3ace-4522-8943-055e9e87a94b)" height = "450px" width="400px"/></td>
   </tr>
   <tr> 
     <td>MD. Rabby Islam</td>
