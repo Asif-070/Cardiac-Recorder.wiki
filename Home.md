@@ -65,7 +65,7 @@ Here is the details of the application.
 
 # Testing video
 <ul>
+  <li><a href="" target="_blank">Unit testing video</a></li>
   <li><a href="" target="_blank">Ui testing video</a></li>
-  <li><a href="">Unit testing video</a></li>
 </ul>
 
