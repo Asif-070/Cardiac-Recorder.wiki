@@ -28,23 +28,23 @@ Here is the details of the application.
 
 <table>
   <tr> 
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/6315983b-67fe-457e-b654-1406b25d8cd1" height = "500px" width="600px"/></td>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/978f2489-703f-4db7-a9ae-79894470effb" height = "500px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/6315983b-67fe-457e-b654-1406b25d8cd1" height = "300px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/978f2489-703f-4db7-a9ae-79894470effb" height = "300px" width="600px"/></td>
   </tr>
   <tr> 
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/6fa4df79-aef5-4f66-825b-e42b5e27a7d9" height = "500px" width="600px"/></td>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/9468d25b-ed01-498f-a507-9577aa866c15" height = "500px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/6fa4df79-aef5-4f66-825b-e42b5e27a7d9" height = "300px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/9468d25b-ed01-498f-a507-9577aa866c15" height = "300px" width="600px"/></td>
   </tr>
   <tr> 
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/5ece787d-9dd2-4436-96d9-3b2ad04514c4" height = "500px" width="600px"/></td>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/bc40a24e-5420-4c99-80a8-e3ddf28ccd37" height = "500px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/5ece787d-9dd2-4436-96d9-3b2ad04514c4" height = "300px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/bc40a24e-5420-4c99-80a8-e3ddf28ccd37" height = "300px" width="600px"/></td>
   </tr>
   <tr>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/c1941d65-eaed-4afb-8091-75127bfd340f" height = "500px" width="600px"/></td>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/0b54687b-1357-4688-bf31-7453d593fdc6" height = "500px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/c1941d65-eaed-4afb-8091-75127bfd340f" height = "300px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/0b54687b-1357-4688-bf31-7453d593fdc6" height = "300px" width="600px"/></td>
   </tr>
   <tr>
-    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/4594165e-b6b3-4aa6-8f93-e297c113a58f" height = "500px" width="600px"/></td>
+    <td><img src = "https://github.com/Alastor7676/Cardiac-Recorder/assets/126903579/4594165e-b6b3-4aa6-8f93-e297c113a58f" height = "300px" width="600px"/></td>
   </tr>
 
 </table>
