@@ -60,12 +60,12 @@ Here is the details of the application.
 
 # Final project video
 <ul>
-  <li><a href="">Final project video</a></li>
+  <li><a href="https://drive.google.com/file/d/1RCEOzScf4lPoKI_ptV4GbMmULMWgeoot/view?usp=drive_link">Final project video</a></li>
 </ul>
 
 # Testing video
 <ul>
-  <li><a href="" target="_blank">Unit testing video</a></li>
-  <li><a href="" target="_blank">Ui testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1iWnZarrodJoNKyFsrxtMuBBl-TofD8ge/view?usp=drive_link" target="_blank">Unit testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1GU5V9pvsD5l3PXc7gQXcDJH1adNrsHM_/view?usp=drive_link" target="_blank">Ui testing video</a></li>
 </ul>
 
